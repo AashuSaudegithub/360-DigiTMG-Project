@@ -6,7 +6,7 @@ Project Overview
 
 Medical inventory management plays a critical role in ensuring the availability of essential supplies while controlling costs. In this project, historical inventory data was analyzed to identify inefficiencies, demand trends, and opportunities for optimization.
 
-Key Activities
+Key Activities -
 
 Data cleaning and preprocessing to ensure accuracy and consistency
 
@@ -18,7 +18,7 @@ Application of optimization and analytical techniques to support better inventor
 
 Generation of actionable insights for cost reduction and improved availability
 
-Tools & Technologies
+Tools & Technologies :
 
 Python (Pandas, NumPy, Matplotlib)
 
@@ -26,6 +26,6 @@ Excel
 
 Jupyter Notebook
 
-Outcome
+Outcome :
 
 The project demonstrates the use of data analysis and optimization concepts to support informed decision-making in healthcare inventory management, with a focus on improving efficiency, reducing wastage, and maintaining optimal stock levels.
